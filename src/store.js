@@ -10,8 +10,8 @@
 import { useSyncExternalStore } from "react";
 import { sampleManifests, sampleSpecs, sampleComments } from "./data/samples.js";
 
-const FILES_KEY = (id) => `mokio.v1.files.${id}`;
-const SESSION_KEY = "mokio.v1.session";
+const FILES_KEY = (id) => `mokio.v2.files.${id}`;
+const SESSION_KEY = "mokio.v2.session";
 const PROTOTYPES = sampleManifests.map((m) => m.id);
 
 const read = (key) => {

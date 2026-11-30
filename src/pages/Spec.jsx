@@ -34,7 +34,7 @@ function EntryForm({ p, kind, entry, onDone }) {
         text: text.trim(),
         screens,
         status: kind === "question" ? "open" : "agreed",
-        source: `Written by ${personFor(session.role).name.split(" ")[0]}`,
+        source: `Written by ${personFor(session.role).name}`,
       });
     onDone();
   };

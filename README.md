@@ -4,7 +4,7 @@ Mokio manages UI prototypes: screens, review comments, spec. This repo is the re
 
 ## Phase 1: clickable app
 
-- Sign in by picking a role (Owner, Designer, Reviewer, Developer). "View as" in the top bar switches role.
+- Sign in by picking a role (no names; a person is shown by their role) (Owner, Designer, Reviewer, Developer). "View as" in the top bar switches role.
 - Two built-in sample prototypes, Nest and Tazko. Creating new ones comes in phase 4.
 - Screens, Review (pin comments, shared draft, resolve, orphaned list, approve) and Spec (add, edit, delete).
 - Settings: GitHub (phase 2) and Claude (phase 4) are placeholders.

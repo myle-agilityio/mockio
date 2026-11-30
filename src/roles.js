@@ -1,10 +1,11 @@
 // Who may do what. Follows the Roles table in the report; enforced inside Mokio only.
 
+// No names in phase 1: a person is their role.
 export const people = [
-  { id: "linh", name: "Linh Tran", role: "owner", initials: "LT", tone: 0, does: "Owns the libraries, applies options, archives prototypes" },
-  { id: "minh", name: "Minh Pham", role: "designer", initials: "MP", tone: 1, does: "Authors prototypes and sends reviews to Claude" },
-  { id: "hoa", name: "Hoa Le", role: "reviewer", initials: "HL", tone: 3, does: "Comments on screens and approves them" },
-  { id: "khoa", name: "Khoa Vu", role: "developer", initials: "KV", tone: 2, does: "Reads the prototype as the spec and asks questions" },
+  { id: "owner", name: "Owner", role: "owner", initials: "OW", tone: 0, does: "Owns the libraries, applies options, archives prototypes" },
+  { id: "designer", name: "Designer", role: "designer", initials: "DE", tone: 1, does: "Authors prototypes and sends reviews to Claude" },
+  { id: "reviewer", name: "Reviewer", role: "reviewer", initials: "RE", tone: 3, does: "Comments on screens and approves them" },
+  { id: "developer", name: "Developer", role: "developer", initials: "DV", tone: 2, does: "Reads the prototype as the spec and asks questions" },
 ];
 
 export const roleNames = {

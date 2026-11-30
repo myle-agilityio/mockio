@@ -26,7 +26,6 @@ export function SignIn() {
                   <b>{roleNames[p.role]}</b>
                   <small>{p.does}</small>
                 </span>
-                <span className="persona-role">{p.name}</span>
               </button>
             </li>
           ))}

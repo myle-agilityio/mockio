@@ -126,7 +126,7 @@ function CommentCard({ p, c, n, me, current, selected, orphan, onSelect }) {
           <div className="cmt-foot">
             <Chip tone="ok">
               <Check size={12} />
-              Resolved by {personById(c.resolvedBy).name.split(" ")[0]}, {when(c.resolvedAt)}
+              Resolved by {personById(c.resolvedBy).name}, {when(c.resolvedAt)}
             </Chip>
             <span className="toolbar-space" />
             <Button size="sm" variant="ghost" icon={<RotateCcw />} disabled={!mayResolve} why={why.resolve} onClick={() => reopenComment(p.id, c.path)}>
@@ -325,7 +325,7 @@ export function Review({ p, screenId, view }) {
                     <b>{c.elLabel}</b>
                     <p>{c.text}</p>
                     <small className="muted">
-                      {personById(c.author).name.split(" ")[0]}, {when(c.createdAt)}
+                      {personById(c.author).name}, {when(c.createdAt)}
                     </small>
                   </div>
                   <Button size="sm" icon={<Check />} disabled={!can(me.role, "resolve")} why={why.resolve} onClick={() => resolveComment(p.id, c.path, me.id)}>

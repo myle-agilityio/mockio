@@ -29,7 +29,7 @@ export function TopBar() {
         >
           {(close) =>
             roles.map((r) => (
-              <MenuItem key={r} on={r === me.role} icon={<Avatar p={personFor(r)} size="sm" />} hint={personFor(r).name} onClick={() => (close(), signIn(r))}>
+              <MenuItem key={r} on={r === me.role} icon={<Avatar p={personFor(r)} size="sm" />} onClick={() => (close(), signIn(r))}>
                 {roleNames[r]}
               </MenuItem>
             ))
@@ -76,7 +76,7 @@ export function Shell({ children }) {
           <Avatar p={me} />
           <div className="side-who">
             <b>{me.name}</b>
-            <small>{roleNames[me.role]}</small>
+            <small>Signed in</small>
           </div>
           <button type="button" className="btn ghost icon-only" aria-label="Sign out" title="Sign out" onClick={() => (signOut(), go("/signin"))}>
             <LogOut />
